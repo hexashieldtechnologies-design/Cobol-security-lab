@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+# compiled binaries (not the bank/ directory)
+/bank/bank
+/bank/bankfix
+/hello
+/login
+/bank/RESULTS.DAT
+/bank/TXNS.DAT
+/bank/events.jsonl
+/bank/banktrunc
+bank/results/
+migsem/corpus/**/bin/
+/bank/banksafe
+/bank/ACCOUNTS.NEW

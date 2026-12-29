@@ -1,0 +1,14 @@
+# generated attack logs
+events*.jsonl
+
+# compiled COBOL binaries
+bank
+bankfix
+banktrunc
+banktruncfix
+bankallfix
+banksafe
+ACCOUNTS.NEW
+
+# local secrets (LAB_ADMIN_TOKEN, LAB_SECRET_KEY)
+.env
